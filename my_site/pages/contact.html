@@ -2,23 +2,26 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Контакти</title>
+    <!-- Підключення зовнішнього CSS файлу (шлях змінено: ../style.css) -->
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
     <hr>
-    <nav>
+    <nav id="main-nav">
         <a href="../index.html">Головна</a> |
         <a href="gallery.html">Галерея</a> |
         <a href="contact.html">Контакти</a>
     </nav>
     <hr>
 
-    <h1>Зв'яжіться зі мною</h1>
+    <h1 class="page-title">Зв'яжіться зі мною</h1>
     <p>Якщо ви теж любите магічний реалізм або тестування ПЗ, буду радий поспілкуватися.</p>
 
     <h2>Мої контакти:</h2>
-    <ul>
+    <ul class="personal-list">
         <li><strong>Email:</strong> podlisnyakivan@gmail.com</li>
         <li><strong>Telegram:</strong> @ivan_sp_od</li>
         <li><strong>Місто:</strong> Одеса</li>
@@ -27,7 +30,7 @@
     <hr>
     
     <h3>Написати повідомлення:</h3>
-    <form>
+    <form id="contact-form">
         <label for="name">Ваше ім'я:</label><br>
         <input type="text" id="name" name="name"><br><br>
 
@@ -42,7 +45,7 @@
 
     <br>
     <hr>
-    <footer>
+    <footer id="page-footer">
         <small>&copy; 2025. Сторінка контактів.</small>
     </footer>
 

@@ -1,0 +1,179 @@
+/* style.css: Стилі для Резюме Читача та Бібліотеки Борхеса */
+
+/* 1. Загальні стилі */
+body {
+    /* Літературний шрифт і колір фону, що імітує старий папір */
+    font-family: 'Georgia', 'Times New Roman', Times, serif; 
+    color: #333333;
+    background-color: #f7f3e8; /* Світло-бежевий */
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    max-width: 900px; /* Обмеження ширини для кращої читабельності */
+    margin-left: auto;
+    margin-right: auto;
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05); /* Легка тінь по краях */
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #b3a78d; /* Колір, схожий на обкладинку книги */
+    margin: 20px 0;
+}
+
+/* 2. Стилі для Навігації (#main-nav - ідентифікатор) */
+#main-nav {
+    text-align: center;
+    padding: 10px 0;
+}
+
+#main-nav a {
+    color: #4a4a4a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 15px;
+    transition: color 0.3s, background-color 0.3s;
+    letter-spacing: 0.5px;
+}
+
+#main-nav a:hover {
+    color: #000;
+    background-color: #e5e0d3; /* Підсвічування при наведенні */
+    border-radius: 4px;
+}
+
+/* 3. Стилі для Заголовків */
+h1 {
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+    color: #1a1a1a;
+    border-bottom: 2px solid #b3a78d;
+    padding-bottom: 10px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+h2, h3, h4 {
+    color: #333;
+    margin-top: 25px;
+}
+
+/* 4. Стилі для Зображень */
+.avatar-img { /* Клас для аватара */
+    display: block;
+    margin: 20px auto;
+    border: 4px solid #fff;
+    border-radius: 50%; /* Кругле фото */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.book-img, .gallery-img { /* Клас для зображень на сторінках */
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 5. Стилі для Списків */
+.personal-list li { /* Стилі для особистої інформації */
+    margin-bottom: 8px;
+    list-style-type: '📖 '; /* Кастомний маркер */
+}
+
+.reasons-list { /* Стилі для списку причин */
+    list-style-type: upper-roman;
+    padding-left: 40px;
+}
+
+.reasons-list li {
+    background-color: #f0ece1;
+    padding: 5px;
+    margin-bottom: 5px;
+    border-left: 3px solid #b3a78d;
+}
+
+/* 6. Стилі для футера (#page-footer - ідентифікатор) */
+#page-footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 15px;
+    border-top: 1px dashed #b3a78d;
+    color: #777;
+    font-size: 0.9em;
+}
+
+/* 7. Стилі для форми (Сторінка контактів) */
+#contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #4a4a4a;
+}
+
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #b3a78d;
+    border-radius: 5px;
+    box-sizing: border-box; 
+    background-color: #fff;
+}
+
+#contact-form textarea {
+    resize: vertical;
+}
+
+#contact-form input[type="submit"] {
+    background-color: #8d9ab3; /* Синьо-сірий колір */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+#contact-form input[type="submit"]:hover {
+    background-color: #6e7e99;
+}
+
+/* 8. Стилі для галереї (pages/gallery.html) */
+.gallery-item {
+    margin-bottom: 40px;
+    padding: 15px;
+    border: 1px solid #e5e0d3;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.gallery-item em {
+    display: block;
+    text-align: center;
+    font-style: italic;
+    color: #666;
+    margin-top: 10px;
+}
+
+.library-link {
+    display: inline-block;
+    background-color: #c9c5b4;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.library-link:hover {
+    background-color: #b3a78d;
+}

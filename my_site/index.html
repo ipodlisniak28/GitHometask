@@ -2,24 +2,27 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Про мене та Борхеса</title>
+    <!-- Підключення зовнішнього CSS файлу -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <hr>
-    <nav>
+    <nav id="main-nav">
         <a href="index.html">Головна</a> |
         <a href="pages/gallery.html">Галерея</a> |
         <a href="pages/contact.html">Контакти</a>
     </nav>
     <hr>
 
-    <h1>Резюме читача</h1>
+    <h1 class="page-title">Резюме читача</h1>
 
-    <img src="photo/avatar.jpg" alt="Моє фото" width="200">
+    <img class="avatar-img" src="photo/avatar.jpg" alt="Моє фото" width="200">
     
     <h2>Особиста інформація</h2>
-    <ul>
+    <ul class="personal-list">
         <li><strong>Ім'я:</strong> Іван</li>
         <li><strong>Рід занять:</strong> QA Manual / Дослідник літератури</li>
         <li><strong>Місто:</strong> Одеса, Україна</li>
@@ -32,7 +35,7 @@
     <h3>"Вавилонська бібліотека" (La biblioteca de Babel)</h3>
     <p><strong>Автор:</strong> Хорхе Луїс Борхес (1941)</p>
     
-    <img src="photo/borges.jpg" alt="Хорхе Луїс Борхес" width="300">
+    <img class="book-img" src="photo/borges.jpg" alt="Хорхе Луїс Борхес" width="300">
 
     <p>
         Це оповідання описує всесвіт у формі гігантської бібліотеки, що складається з нескінченної кількості шестигранних галерей.
@@ -40,7 +43,7 @@
     </p>
     
     <h4>Чому ця книга важлива для мене:</h4>
-    <ol>
+    <ol class="reasons-list">
         <li>Вона змінює уявлення про нескінченність.</li>
         <li>Вона показує пошук сенсу в хаосі інформації.</li>
         <li>Це ідеальна метафора сучасного інтернету.</li>
@@ -48,7 +51,7 @@
 
     <br>
     <hr>
-    <footer>
+    <footer id="page-footer">
         <small>&copy; 2025. Сайт створено на чистому HTML.</small>
     </footer>
 
